@@ -6,7 +6,7 @@ import { ShopContext } from '../context/ShopContext'
 const Navbar = () => {
 
     const [visible, setVisible] = useState(false)
-    const { setShowSearch } = useContext(ShopContext)
+    const { setShowSearch, getCartCount } = useContext(ShopContext)
 
   return (
     <div className='flex flex-col-reverse sm:flex-row items-center justify-between py-5 font-medium gap-5'>
@@ -33,7 +33,7 @@ const Navbar = () => {
        </NavLink>
       </ul>
 
-      <div className='flex items-center sm:gap-5 gap-7 '>
+      <div className='flex items-center sm:gap-5 gap-[15vw] '>
         <img onClick={() => setShowSearch(true)} src={assets.search_icon} className='w-5 cursor-pointer' alt="" />
 
    
@@ -49,7 +49,7 @@ const Navbar = () => {
       </div>
       <Link to='/cart' className='relative'>
         <img src={assets.cart_icon} className='w-5 min-w-5' alt="" />
-        <p className='absolute right-[-5px] bottom-[-5px] w-4 leading-4 text-center bg-black text-white aspect-square rounded-full text-[8px]'>10</p>
+        <p className='absolute right-[-5px] bottom-[-5px] w-4 leading-4 text-center bg-black text-white aspect-square rounded-full text-[8px]'>{getCartCount()}</p>
       </Link>
       <img onClick={()=>setVisible(true)} src={assets.menu_icon} className='w-5 cursor-pointer sm:hidden' alt="" />
 
