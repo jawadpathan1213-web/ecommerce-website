@@ -26,7 +26,7 @@ const About = () => {
 
       <Title text1={'ABOUT'} text2={'US'}/>
       </div>
-      <div className='my-5 sm:my-10 mb-28 flex w-full items-center gap-5 sm:gap-10 flex-col md:flex-row text-sm md:text-base'>
+      <div className='my-0 sm:my-10 mb-5 sm:mb-28 flex w-full items-center gap-5 sm:gap-10 flex-col md:flex-row text-sm md:text-base'>
         <img className='w-full md:h-[500px] lg:h-auto  md:w-[40vw] lg:w-[30vw]' src={assets.about_img} alt="img" />
          <div className='flex flex-col gap-5 sm:gap-[2vw]'>
           <p className="text-gray-600 font-semibold">Forever was born out of a passion for innovation and a desire to revolutionize the way people shop online. Our journey began with a simple idea: to provide a platform where customers can easily discover, explore, and purchase a wide range of products from the comfort of their homes.</p>
@@ -42,7 +42,7 @@ const About = () => {
       <div className="font-semibold text-2xl max-[400px]:text-xl">
       <Title text1={'WHY'} text2={'CHOOSE US'}/>
       </div>
-      <div className="grid grid-cols-2 max-[400px]:grid-cols-1 md:grid-cols-3 gap-2 my-10 mb-15 text-sm">
+      <div className="grid grid-cols-2 max-[400px]:grid-cols-1 md:grid-cols-3 gap-2 sm:my-10 mb-15 text-sm">
         { array.map((item, index)=>(
 
         <div key={index} className="flex flex-col gap-[2vw] max-[400px]:p-[10vw] p-[5vw] border border-gray-300">
